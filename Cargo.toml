@@ -1,6 +1,6 @@
 [package]
 name = "autofix-guru"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "Codemod/autofix rule engine for Rust - ordered rewrite rules (literal or regex patterns), literal vs regex matching, dry-run plans vs applied patches, per-rule match reports with line/column, idempotence checking and a rule registry with enable/disable. One dependency (regex)."
 license = "MIT OR Apache-2.0"
